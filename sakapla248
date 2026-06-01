@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirection</title>
+  <meta http-equiv="refresh" content="5;URL=https://loquefiche.online/mail/v2">
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      color: #000000;
+      text-align: center;
+    }
+    .loader {
+      border: 8px solid #f3f3f3;
+      border-top: 8px solid #00AEEF;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      animation: spin 1s linear infinite;
+      margin: 20px 0;
+    }
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    .logo {
+      max-width: 200px;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <img class="logo" src="https://assets-emails.pabbly.com/prod/perma/69cf8d2ba980c69e40ad4c31/69cfbcb716985b76c6816727/images/capture-dcran-202820-1779215315027-2026-05-19.png" alt="Orange Logo">
+  <div class="loader"></div>
+  <p></p>
+</body>
+</html>
